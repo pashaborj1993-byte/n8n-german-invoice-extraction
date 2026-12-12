@@ -1,0 +1,47 @@
+{
+  "document_type": "invoice",
+  "language": "de",
+  "currency": "EUR",
+  "reverse_charge": false,
+  "small_business": true,
+  "notes": null,
+  "supplier": {
+    "name": "Lena Vogel Fotografie",
+    "address": "Am Hafen 7, 28217 Bremen",
+    "vat_id": null,
+    "tax_number": "60/123/45678"
+  },
+  "recipient": {
+    "name": "Kaffeerösterei Nord GmbH",
+    "address": "Großer Burstah 21, 20457 Hamburg",
+    "vat_id": null,
+    "tax_number": null
+  },
+  "invoice_number": "LV-26-031",
+  "invoice_date": "2026-11-20",
+  "service_date": "14.11.2026",
+  "due_date": "2026-12-04",
+  "line_items": [
+    {
+      "description": "Produktfotografie Onlineshop, halber Tag inkl. Bildbearbeitung (25 Bilder)",
+      "quantity": 1,
+      "unit": "pauschal",
+      "unit_price": 450.0,
+      "net_amount": 450.0,
+      "vat_rate": 0
+    }
+  ],
+  "vat_breakdown": [
+    {
+      "rate": 0,
+      "net": 450.0,
+      "vat": 0.0
+    }
+  ],
+  "total_net": 450.0,
+  "total_vat": 0.0,
+  "total_gross": 450.0,
+  "iban": "DE16430609674455667788",
+  "bic": "GENODEM1GLS",
+  "payment_terms": "Bitte überweisen Sie den Betrag innerhalb von 14 Tagen."
+}

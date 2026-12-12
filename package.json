@@ -1,0 +1,14 @@
+{
+  "name": "n8n-german-invoice-extraction",
+  "version": "1.0.0",
+  "description": "n8n workflow: German invoice (Rechnung) extraction with Claude and deterministic § 14 UStG checks",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build-workflow.mjs",
+    "test": "node --test test/*.test.mjs",
+    "demo": "node scripts/demo.mjs"
+  }
+}

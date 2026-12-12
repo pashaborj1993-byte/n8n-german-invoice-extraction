@@ -1,0 +1,68 @@
+{
+  "document_type": "invoice",
+  "language": "de",
+  "currency": "EUR",
+  "reverse_charge": false,
+  "small_business": false,
+  "notes": null,
+  "supplier": {
+    "name": "Bäckerei Sonnenkorn Inh. Peter Brandt",
+    "address": "Lindenallee 3, 80331 München",
+    "vat_id": null,
+    "tax_number": "143/215/50981"
+  },
+  "recipient": {
+    "name": "Muster Digital GmbH",
+    "address": "Torstraße 101, 10119 Berlin",
+    "vat_id": null,
+    "tax_number": null
+  },
+  "invoice_number": "2026-0912",
+  "invoice_date": "2026-12-03",
+  "service_date": "03.12.2026",
+  "due_date": "2026-12-10",
+  "line_items": [
+    {
+      "description": "Frühstücksplatte groß (Lieferung)",
+      "quantity": 3,
+      "unit": "Stk.",
+      "unit_price": 45.0,
+      "net_amount": 135.0,
+      "vat_rate": 7
+    },
+    {
+      "description": "Kaffee-Service inkl. Geschirr",
+      "quantity": 1,
+      "unit": "pauschal",
+      "unit_price": 50.0,
+      "net_amount": 50.0,
+      "vat_rate": 19
+    },
+    {
+      "description": "Lieferpauschale",
+      "quantity": 1,
+      "unit": "pauschal",
+      "unit_price": 15.0,
+      "net_amount": 15.0,
+      "vat_rate": 19
+    }
+  ],
+  "vat_breakdown": [
+    {
+      "rate": 7,
+      "net": 135.0,
+      "vat": 9.45
+    },
+    {
+      "rate": 19,
+      "net": 65.0,
+      "vat": 12.35
+    }
+  ],
+  "total_net": 200.0,
+  "total_vat": 21.8,
+  "total_gross": 221.8,
+  "iban": "DE35701500000088776655",
+  "bic": "SSKMDEMMXXX",
+  "payment_terms": "Zahlbar innerhalb von 7 Tagen."
+}
